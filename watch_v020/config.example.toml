@@ -1,0 +1,22 @@
+# 复制为 config.toml（已在 .gitignore 中，不会被提交），填入你自己的信息。
+[profile]
+timezone = "Asia/Shanghai"
+age = 30                      # 用于 Tanaka HRmax；有实测值请填 hr_max_measured
+sex = "male"                  # "male" / "female"，影响 Banister TRIMP 系数；不确定可删除此行
+# hr_max_measured = 188
+sleep_need_min = 480          # 你自己的睡眠需求（分钟）；只在反馈闭环证明需要时才修改
+
+[profile.plan]                # 0=周一 … 6=周日：strength / endurance / walk / rest
+"0" = "strength"
+"1" = "walk"
+"2" = "strength"
+"3" = "walk"
+"4" = "strength"
+"5" = "walk"
+"6" = "rest"
+
+# 可选：覆盖算法参数（会改变 params_hash，所有预测记录都会带上新哈希）
+# [params]
+# source_priority = ["watch", "iphone"]
+# [params.recovery]
+# w_hrv = 0.45

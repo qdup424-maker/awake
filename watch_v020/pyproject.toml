@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "watch2"
+version = "0.2.0"
+description = "Private, local-only Apple Watch / Apple Health analysis engine (v0.2.0, shadow mode next to v0.1)"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24"]
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+watch2 = "watch2.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["watch2*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

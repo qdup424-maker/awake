@@ -1,0 +1,415 @@
+{
+ "v02_default": {
+  "rec_rho_readiness": {
+   "v1_mean": 0.5691562347983511,
+   "v2_mean": 0.5643417301402598,
+   "diff_mean": -0.004814504658091167,
+   "ci95": [
+    -0.0305418772503476,
+    0.01971308851826527
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_rho_energy": {
+   "v1_mean": 0.3078604798416999,
+   "v2_mean": 0.2935757404002951,
+   "diff_mean": -0.014284739441404782,
+   "ci95": [
+    -0.031386741737650735,
+    0.0025697699602985125
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_auc_lowenergy": {
+   "v1_mean": 0.8119385096811483,
+   "v2_mean": 0.7991535162959853,
+   "diff_mean": -0.01278499338516306,
+   "ci95": [
+    -0.043336082906938994,
+    0.024168435555941885
+   ],
+   "verdict": "no significant difference"
+  },
+  "red_precision": {
+   "v1_mean": 0.6097209104423698,
+   "v2_mean": 0.6031932833093905,
+   "diff_mean": -0.006527627132979316,
+   "ci95": [
+    -0.028959933628921887,
+    0.01704125856204485
+   ],
+   "verdict": "no significant difference"
+  },
+  "illness": {
+   "v1": {
+    "sensitivity": 0.788235294117647,
+    "lead_days": 1.4270833333333333,
+    "false_alerts_per_30d": 0.008241758241758242
+   },
+   "v2red": {
+    "sensitivity": 0.9294117647058824,
+    "lead_days": 1.2107843137254901,
+    "false_alerts_per_30d": 0.04008342270356081
+   },
+   "v2any": {
+    "sensitivity": 1.0,
+    "lead_days": -0.23137254901960783,
+    "false_alerts_per_30d": 1.8086757808176248
+   }
+  }
+ },
+ "symmetric": {
+  "rec_rho_readiness": {
+   "v1_mean": 0.5691562347983511,
+   "v2_mean": 0.5684541922863277,
+   "diff_mean": -0.0007020425120233681,
+   "ci95": [
+    -0.02625162616249709,
+    0.024036301083121873
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_rho_energy": {
+   "v1_mean": 0.3078604798416999,
+   "v2_mean": 0.29661701638114246,
+   "diff_mean": -0.011243463460557417,
+   "ci95": [
+    -0.027961234433471222,
+    0.004788485423663088
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_auc_lowenergy": {
+   "v1_mean": 0.8119385096811483,
+   "v2_mean": 0.8068750751750867,
+   "diff_mean": -0.005063434506061652,
+   "ci95": [
+    -0.03597113306112942,
+    0.033217893051220165
+   ],
+   "verdict": "no significant difference"
+  },
+  "red_precision": {
+   "v1_mean": 0.6097209104423698,
+   "v2_mean": 0.6102867718641891,
+   "diff_mean": 0.0005658614218193636,
+   "ci95": [
+    -0.02349947723644211,
+    0.02317276329709555
+   ],
+   "verdict": "no significant difference"
+  },
+  "illness": {
+   "v1": {
+    "sensitivity": 0.788235294117647,
+    "lead_days": 1.4270833333333333,
+    "false_alerts_per_30d": 0.008241758241758242
+   },
+   "v2red": {
+    "sensitivity": 0.9294117647058824,
+    "lead_days": 1.2107843137254901,
+    "false_alerts_per_30d": 0.04008342270356081
+   },
+   "v2any": {
+    "sensitivity": 1.0,
+    "lead_days": -0.23137254901960783,
+    "false_alerts_per_30d": 1.8086757808176248
+   }
+  }
+ },
+ "raw_sdnn": {
+  "rec_rho_readiness": {
+   "v1_mean": 0.5691562347983511,
+   "v2_mean": 0.5557246167835859,
+   "diff_mean": -0.013431618014765136,
+   "ci95": [
+    -0.03824530619409518,
+    0.01022555970708458
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_rho_energy": {
+   "v1_mean": 0.3078604798416999,
+   "v2_mean": 0.29273656952335064,
+   "diff_mean": -0.015123910318349282,
+   "ci95": [
+    -0.032347309879431234,
+    0.001513398879109122
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_auc_lowenergy": {
+   "v1_mean": 0.8119385096811483,
+   "v2_mean": 0.8047233368998079,
+   "diff_mean": -0.00721517278134046,
+   "ci95": [
+    -0.03743788197519978,
+    0.027979539296097884
+   ],
+   "verdict": "no significant difference"
+  },
+  "red_precision": {
+   "v1_mean": 0.6097209104423698,
+   "v2_mean": 0.6094024055440275,
+   "diff_mean": -0.0003185048983423089,
+   "ci95": [
+    -0.025308534229477663,
+    0.023417758644319015
+   ],
+   "verdict": "no significant difference"
+  },
+  "illness": {
+   "v1": {
+    "sensitivity": 0.788235294117647,
+    "lead_days": 1.4270833333333333,
+    "false_alerts_per_30d": 0.008241758241758242
+   },
+   "v2red": {
+    "sensitivity": 0.9176470588235294,
+    "lead_days": 1.2647058823529411,
+    "false_alerts_per_30d": 0.008021390374331552
+   },
+   "v2any": {
+    "sensitivity": 1.0,
+    "lead_days": -0.17254901960784313,
+    "false_alerts_per_30d": 1.7545188347615053
+   }
+  }
+ },
+ "reliability": {
+  "rec_rho_readiness": {
+   "v1_mean": 0.5691562347983511,
+   "v2_mean": 0.5837744196526,
+   "diff_mean": 0.014618184854248931,
+   "ci95": [
+    -0.013655900676540314,
+    0.0429662935176226
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_rho_energy": {
+   "v1_mean": 0.3078604798416999,
+   "v2_mean": 0.29960890547376756,
+   "diff_mean": -0.008251574367932368,
+   "ci95": [
+    -0.03065772646624366,
+    0.013660300021352673
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_auc_lowenergy": {
+   "v1_mean": 0.8119385096811483,
+   "v2_mean": 0.8175156405910087,
+   "diff_mean": 0.005577130909860302,
+   "ci95": [
+    -0.04446297083434209,
+    0.061121359016247094
+   ],
+   "verdict": "no significant difference"
+  },
+  "red_precision": {
+   "v1_mean": 0.6097209104423698,
+   "v2_mean": 0.6068663855090863,
+   "diff_mean": -0.002854524933283392,
+   "ci95": [
+    -0.029068479576937322,
+    0.023390359089365886
+   ],
+   "verdict": "no significant difference"
+  },
+  "illness": {
+   "v1": {
+    "sensitivity": 0.788235294117647,
+    "lead_days": 1.4270833333333333,
+    "false_alerts_per_30d": 0.008241758241758242
+   },
+   "v2red": {
+    "sensitivity": 0.9294117647058824,
+    "lead_days": 1.2107843137254901,
+    "false_alerts_per_30d": 0.04008342270356081
+   },
+   "v2any": {
+    "sensitivity": 1.0,
+    "lead_days": -0.23137254901960783,
+    "false_alerts_per_30d": 1.8086757808176248
+   }
+  }
+ },
+ "w_v01_like": {
+  "rec_rho_readiness": {
+   "v1_mean": 0.5691562347983511,
+   "v2_mean": 0.5533882619694925,
+   "diff_mean": -0.01576797282885854,
+   "ci95": [
+    -0.038650301270734586,
+    0.0056896352934265705
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_rho_energy": {
+   "v1_mean": 0.3078604798416999,
+   "v2_mean": 0.2919493286519584,
+   "diff_mean": -0.015911151189741547,
+   "ci95": [
+    -0.031089061733696445,
+    -0.00047609522154068716
+   ],
+   "verdict": "v0.1 better"
+  },
+  "rec_auc_lowenergy": {
+   "v1_mean": 0.8119385096811483,
+   "v2_mean": 0.7915029743365197,
+   "diff_mean": -0.020435535344628657,
+   "ci95": [
+    -0.045847983765891234,
+    0.00868083757235022
+   ],
+   "verdict": "no significant difference"
+  },
+  "red_precision": {
+   "v1_mean": 0.6097209104423698,
+   "v2_mean": 0.6081839542299432,
+   "diff_mean": -0.0015369562124264657,
+   "ci95": [
+    -0.022084418788637816,
+    0.01919145376511499
+   ],
+   "verdict": "no significant difference"
+  },
+  "illness": {
+   "v1": {
+    "sensitivity": 0.788235294117647,
+    "lead_days": 1.4270833333333333,
+    "false_alerts_per_30d": 0.008241758241758242
+   },
+   "v2red": {
+    "sensitivity": 0.9294117647058824,
+    "lead_days": 1.2107843137254901,
+    "false_alerts_per_30d": 0.04008342270356081
+   },
+   "v2any": {
+    "sensitivity": 1.0,
+    "lead_days": -0.23137254901960783,
+    "false_alerts_per_30d": 1.8086757808176248
+   }
+  }
+ },
+ "plus_sleep_hr": {
+  "rec_rho_readiness": {
+   "v1_mean": 0.5691562347983511,
+   "v2_mean": 0.6050589930097325,
+   "diff_mean": 0.03590275821138152,
+   "ci95": [
+    0.006338785343272158,
+    0.06401789166737694
+   ],
+   "verdict": "v0.2 better"
+  },
+  "rec_rho_energy": {
+   "v1_mean": 0.3078604798416999,
+   "v2_mean": 0.314255752841756,
+   "diff_mean": 0.006395273000056066,
+   "ci95": [
+    -0.01447121611222436,
+    0.02673747903881114
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_auc_lowenergy": {
+   "v1_mean": 0.8119385096811483,
+   "v2_mean": 0.824787228509857,
+   "diff_mean": 0.012848718828708602,
+   "ci95": [
+    -0.023996565853783267,
+    0.05705472281735438
+   ],
+   "verdict": "no significant difference"
+  },
+  "red_precision": {
+   "v1_mean": 0.6097209104423698,
+   "v2_mean": 0.6304206387303019,
+   "diff_mean": 0.02069972828793217,
+   "ci95": [
+    -0.0033526076848434507,
+    0.04472698213121798
+   ],
+   "verdict": "no significant difference"
+  },
+  "illness": {
+   "v1": {
+    "sensitivity": 0.788235294117647,
+    "lead_days": 1.4270833333333333,
+    "false_alerts_per_30d": 0.008241758241758242
+   },
+   "v2red": {
+    "sensitivity": 0.9294117647058824,
+    "lead_days": 1.2107843137254901,
+    "false_alerts_per_30d": 0.04008342270356081
+   },
+   "v2any": {
+    "sensitivity": 1.0,
+    "lead_days": -0.23137254901960783,
+    "false_alerts_per_30d": 1.8086757808176248
+   }
+  }
+ },
+ "reliability+sleep_hr": {
+  "rec_rho_readiness": {
+   "v1_mean": 0.5691562347983511,
+   "v2_mean": 0.627392641272236,
+   "diff_mean": 0.058236406473885026,
+   "ci95": [
+    0.024487144189687136,
+    0.09109073163769105
+   ],
+   "verdict": "v0.2 better"
+  },
+  "rec_rho_energy": {
+   "v1_mean": 0.3078604798416999,
+   "v2_mean": 0.3200641895462902,
+   "diff_mean": 0.012203709704590254,
+   "ci95": [
+    -0.011588260192704468,
+    0.03606832188486951
+   ],
+   "verdict": "no significant difference"
+  },
+  "rec_auc_lowenergy": {
+   "v1_mean": 0.8119385096811483,
+   "v2_mean": 0.8403283640566617,
+   "diff_mean": 0.02838985437551331,
+   "ci95": [
+    -0.022290342194217907,
+    0.08323470884243675
+   ],
+   "verdict": "no significant difference"
+  },
+  "red_precision": {
+   "v1_mean": 0.6097209104423698,
+   "v2_mean": 0.6352438412961271,
+   "diff_mean": 0.025522930853757342,
+   "ci95": [
+    -0.0010597578469519365,
+    0.050957071376529606
+   ],
+   "verdict": "no significant difference"
+  },
+  "illness": {
+   "v1": {
+    "sensitivity": 0.788235294117647,
+    "lead_days": 1.4270833333333333,
+    "false_alerts_per_30d": 0.008241758241758242
+   },
+   "v2red": {
+    "sensitivity": 0.9294117647058824,
+    "lead_days": 1.2107843137254901,
+    "false_alerts_per_30d": 0.04008342270356081
+   },
+   "v2any": {
+    "sensitivity": 1.0,
+    "lead_days": -0.23137254901960783,
+    "false_alerts_per_30d": 1.8086757808176248
+   }
+  }
+ }
+}

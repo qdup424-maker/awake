@@ -1,0 +1,12 @@
+# Never commit personal health data
+data/
+out/
+*.xml
+*.zip
+*.jsonl
+*.csv
+!tests/fixtures/*.csv
+config.toml
+__pycache__/
+*.egg-info/
+.pytest_cache/

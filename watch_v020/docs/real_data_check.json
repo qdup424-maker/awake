@@ -1,0 +1,50 @@
+{
+ "source": "github.com/gireeshkbogu/AnomalyDetect (MIT), Mishra et al. 2020",
+ "participants": {
+  "AHYIJDV": {
+   "days_total": 75,
+   "days_evaluated(after 30-day warm-up)": 45,
+   "days_with_rhr": 75,
+   "v01_red_days": 0,
+   "v02_red_days": 0,
+   "v02_yellow_days": 0,
+   "v01_red_per30d": 0.0,
+   "v02_red_per30d": 0.0,
+   "v02_yellow_or_red_per30d": 0.0,
+   "rhrad_published_days_with_any_anomalous_hour": 67,
+   "v02_alert_dates": [],
+   "v01_alert_dates": []
+  },
+  "AJWW3IY": {
+   "days_total": 75,
+   "days_evaluated(after 30-day warm-up)": 45,
+   "days_with_rhr": 75,
+   "v01_red_days": 3,
+   "v02_red_days": 0,
+   "v02_yellow_days": 12,
+   "v01_red_per30d": 2.0,
+   "v02_red_per30d": 0.0,
+   "v02_yellow_or_red_per30d": 8.0,
+   "rhrad_published_days_with_any_anomalous_hour": 67,
+   "v02_alert_dates": [
+    "2024-08-02",
+    "2024-08-03",
+    "2024-08-04",
+    "2024-08-05",
+    "2024-08-06",
+    "2024-08-07",
+    "2024-08-08",
+    "2024-08-09",
+    "2024-08-10",
+    "2024-08-11",
+    "2024-08-12",
+    "2024-08-13"
+   ],
+   "v01_alert_dates": [
+    "2024-08-03",
+    "2024-08-04",
+    "2024-08-05"
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "params_hash": "402001e05af2",
+ "code_hash": "c14cb5e88662d512",
+ "frozen_at": "2026-12-05T11:17:18",
+ "note": "v0.2.0 parameters and algorithm code frozen BEFORE the holdout run. Dev-set choices: see docs/dev_experiments.json.",
+ "post_freeze_edits": [
+  {
+   "file": "watch2/ingest/dedup.py",
+   "change": "docstring wording only (privacy scrub before public commit)",
+   "new_code_hash": "d8995782fe3c26b3",
+   "holdout_rerun_identical": true
+  }
+ ],
+ "accepted_code_hashes": [
+  "c14cb5e88662d512",
+  "d8995782fe3c26b3"
+ ]
+}
